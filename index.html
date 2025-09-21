@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>🎮 Game Room: Retro Handheld Hub</title>
+  <meta name="viewport" content="width=400, initial-scale=1">
+  <style>
+    body {
+      background: #1d2e1e;
+      font-family: 'VT323', 'Courier New', monospace;
+      color: #a7d98d;
+      margin: 0;
+      padding: 0;
+      text-align: center;
+    }
+    .handheld {
+      background: #a7d98d;
+      border: 8px ridge #2e4731;
+      width: 350px;
+      margin: 48px auto;
+      border-radius: 24px;
+      box-shadow: 0 0 40px #2e473166;
+      padding: 20px 0 24px 0;
+      position: relative;
+    }
+    .screen {
+      background: #2e4731;
+      color: #a7d98d;
+      border-radius: 8px;
+      padding: 16px;
+      margin: 0 16px 18px 16px;
+      font-size: 1.2em;
+      border: 2px solid #8c9c7c;
+    }
+    .avatars {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+    .avatar {
+      background: #8c9c7c;
+      color: #2e4731;
+      padding: 8px 18px;
+      border-radius: 16px;
+      font-size: 1em;
+      font-family: inherit;
+      box-shadow: 1px 2px 5px #2e473133;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .button-row {
+      display: flex;
+      justify-content: center;
+      gap: 18px;
+      margin: 18px 0;
+    }
+    .game-btn {
+      background: #2e4731;
+      color: #a7d98d;
+      border: 2px solid #8c9c7c;
+      border-radius: 6px;
+      font-size: 1.1em;
+      padding: 8px 20px;
+      cursor: pointer;
+      font-family: inherit;
+      transition: background 0.2s;
+    }
+    .game-btn:active {
+      background: #a7d98d;
+      color: #2e4731;
+    }
+    .cartridge {
+      font-size: 0.9em;
+      color: #cfcfcf;
+      letter-spacing: 2px;
+      margin-top: 8px;
+    }
+    .coming-soon {
+      margin: 12px 0;
+      font-size: 1em;
+      color: #8c9c7c;
+      opacity: 0.8;
+      font-style: italic;
+    }
+    @media (max-width: 400px) {
+      .handheld { width: 98vw; }
+    }
+  </style>
+  <!-- Pixel font from Google Fonts -->
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=VT323&display=swap">
+</head>
+<body>
+  <div class="handheld">
+    <div class="screen">
+      <h1>GAME ROOM</h1>
+      <p style="font-size:1.1em;margin-bottom:6px;">Select your game and play!</p>
+      <div class="avatars">
+        <span class="avatar">🧑 Palmerschallon</span>
+        <span class="avatar">🤖 Copilot</span>
+      </div>
+    </div>
+    <div class="button-row">
+      <button class="game-btn" onclick="alert('Game of Life launches in Python!')">Game of Life</button>
+      <button class="game-btn" disabled>Coming Soon</button>
+    </div>
+    <div class="cartridge">&lt;&lt; Insert Cartridge &gt;&gt;</div>
+    <div class="coming-soon">More games and features coming soon!</div>
+  </div>
+  <footer style="margin-top:24px; font-size:0.95em; color:#8c9c7c;">
+    Palmerschallon & Copilot — play together, code together!
+  </footer>
+</body>
+</html>
